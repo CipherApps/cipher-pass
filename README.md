@@ -1,6 +1,6 @@
 # CipherPass - Privacy Password Manager
 
-![License](https://img.shields.io/badge/License-MIT-yellow.svg) ![Platform](https://img.shields.io/badge/Platform-Android-brightgreen.svg) ![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-purple.svg) ![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline-blue.svg) ![Language](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=flat&logo=kotlin)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg) ![Platform](https://img.shields.io/badge/Platform-Android-brightgreen.svg) ![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-purple.svg) ![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline-blue.svg) ![Language](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=flat&logo=kotlin) [![AlternativeTo](https://img.shields.io/badge/AlternativeTo-CipherPass-00A86B?style=flat-square&logo=alternativeto)](https://alternativeto.net/software/cipherpass/about/)
 
 Vault. Encrypted. Local. Nothing more.
 
